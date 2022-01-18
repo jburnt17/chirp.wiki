@@ -13,7 +13,8 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| game        | integer   | not null              |
+| team_one    | integer   | not null              |
+| team_two    | integer   | not null              |
 | user_id     | integer   | not null, foreign key |
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
