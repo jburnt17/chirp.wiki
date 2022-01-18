@@ -1,14 +1,21 @@
 # 1. User Login/SignUp
-* Users can sign up, login, and log out.
-* When users login they should be redirected to the home page with a feed of their favorite team
-* There will be a Demo Login button to allow someone to access all the features of a signed in user without the need to sign up.
+* A unregistered user can sign up for an account.
+* A unregistered user can use a demo account to preview authenticated user functionality.
+* A registered user can login to their account.
 
 # 2. Chirps 
-* Logged in users can view, create, edit, and delete their own chirps.
+* Logged in users can view chirps.
+* Logged in users can create chirps.
+* Logged in users can edit chirps that they have created.
+* Logged in users can delete chirps that they have created.
 * Chirps can be commented on and liked.
 
-# 3. Comments
-* Logged in users can create, edit and delete their own comments on a chirp.
+# 3. Comments 
+* Logged in users can view comments.
+* Logged in users can create comments.
+* Logged in users can edit comments that they have created.
+* Logged in users can delete comments that they have created.
 
 # 4. Follows
-* Logged in users can follow and unfollow other users.
+* Logged in users can follow another user.
+* Logged in users can unfollow another user.
