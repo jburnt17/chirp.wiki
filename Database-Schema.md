@@ -9,21 +9,30 @@
 | createdAt       | timestamp | not null              |
 | updatedAt       | timestamp | not null              |
 
-# Posts
+# Games
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| content     | varchar   | not null              |
+| game_id     | integer   | not null              |
 | user_id     | integer   | not null, foreign key |
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
 
-# Comments
+# Chirps
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | content     | varchar   | not null              |
 | user_id     | integer   | not null, foreign key |
+| game_id     | integer   | not null, foreign key |
+| createdAt   | timestamp | not null              |
+| updatedAt   | timestamp | not null              |
+
+# Likes
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_id     | varchar   | not null, foreign key |
 | chirp_id    | integer   | not null, foreign key |
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
