@@ -82,3 +82,20 @@
   * When I am on the `/games/:gameId` page:
     * I can delete the chirp if I created it
       * In case I don't want anyone to see the chirp anymore
+
+# Likes
+## Creating Likes
+* As a logged in user, I want to be able to like a chirp
+  * When I'm on the `/games/:gameId` page:
+    * I can like a chirp
+      * So I can let others know that I agree with the users chirp
+## Viewing Likes
+* As a logged in or logged out user, I want to be able to view the amount of likes on a chirp
+  * When I'm on the `/games/:gameId` page:
+    * I can view the amount of likes that are on a chirp
+      * So I can determine if I agree with a popular chirp or not
+## Deleting Likes
+* As a logged in user, I want to be able to remove likes I have made on a chirp
+  * When I'm on the `/games/:gameId` page:
+    * I can remove a like from a chirp
+      * So if I change my mind about a the chirp I can remove the like
