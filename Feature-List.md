@@ -16,5 +16,6 @@
 * Logged in users can delete chirps that they have created.
 
 # 4. Likes
+* Logged in users can view likes on a chirp.
 * Logged in users can like a chirp.
 * Logged in users can unlike a chirp.
