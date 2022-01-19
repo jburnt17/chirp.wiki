@@ -19,3 +19,8 @@
 * Logged in users can view likes on a chirp.
 * Logged in users can like a chirp.
 * Logged in users can unlike a chirp.
+
+# 5. Follows
+* Logged in users can follow teams.
+* Logged in users can unfollow teams.
+* Logged in users can view a list of the teams they're following.
