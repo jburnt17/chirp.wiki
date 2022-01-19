@@ -28,3 +28,32 @@
 * As a logged in user, I want to log out via an easy-to-find log out button on the navigation bar.
    * While on any page of the site:
       * I can log out of my account and be redirected to log-in form.
+
+# Games
+## Create Games
+* As a logged in user I wanna be able to create a game
+  * When I am on the `/` page:
+     * I can create a game by selecting two teams that are scheduled to have a game today
+         * So I can create a room to chat with other users about the game
+
+## Edit Games
+* As a logged in user I wanna be able to edit a game
+  * When I am on the `/` page:
+    * I can update the teams in a game that I have posted
+       * In case I made an error when selecting the teams
+
+## View Games
+* As a logged in user, I want to be able to view a selection of games to chat about
+  * When I am on the `/` page:
+    * I can view a list of games
+      * So that I can view and interact all the games posted by users across the site
+* As a logged in or logged out user I want to be able to view a specific game and its associated chirps and likes
+  * When I am on the `/games/:gameId` page:
+    * I can view the score of the game as well as all the chirps and liked chirps on that particular game
+      * So I can interact with other users who are also interested in the game
+
+## Delete Games
+* As a logged in user, I want to be able to delete a specific game I created
+  * When I am on the `/` or `/games/:gameId` page:
+    * I can delete the game if I created it
+      * In case the game has concluded or I'm not interested in the game anymore
