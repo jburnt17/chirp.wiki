@@ -37,3 +37,13 @@
 | chirp_id    | integer   | not null, foreign key |
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
+
+# Follows
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_id     | varchar   | not null, foreign key |
+| team_id     | integer   | not null              |
+| createdAt   | timestamp | not null              |
+| updatedAt   | timestamp | not null              |
+
